@@ -1,8 +1,4 @@
-.financial-year-card {
-  background: #ffffff;
-  border-radius: 24px;
-  padding: 24px;
-  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+.financial-year-container {
   margin-bottom: 24px;
 }
 
@@ -25,7 +21,10 @@
   background: #f3f4f6;
   color: #374151;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .financial-year-button:hover {

@@ -1,13 +1,19 @@
+import Card from "../../components/Card";
 import Form from "./components/Form/Form";
 import Result from "./components/Result/Result";
 import "./Calculator.css";
+import { useState } from "react";
 
-const Calculator = () => (
-  <div className="calculator-card">
-    <h2 className="calculator-title">Calculate Tax</h2>
-    <Form />
-    <Result />
-  </div>
-);
+const Calculator = ({ financialYear }) => {
+  const [income, setIncome] = useState();
+
+  return (
+    <Card>
+      <h2 className="calculator-title">Calculate Tax</h2>
+      <Form onSubmit={(value) => setIncome(value)} />
+      <Result financialYear={financialYear} income={income} />
+    </Card>
+  );
+};
 
 export default Calculator;
